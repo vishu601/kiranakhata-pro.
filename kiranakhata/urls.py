@@ -18,3 +18,5 @@ urlpatterns = [
     # 🏠 Landing Route Launcher (Direct open karne par automatic dashboard par le jayega)
     path('', ledger_views.dashboard_view, name='home'), 
 ]
+
+#new add
